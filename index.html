@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow &amp; Care 🌿 | Scalp Care Reset Finds</title>
+  <meta name="description" content="Curated, budget-friendly scalp care and hair oiling essentials for a fresh, lightweight wash-day routine." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FAF8F5;
+      --card-white: #FFFFFF;
+      --text-dark: #2C2A29;
+      --text-muted: #6B6661;
+      --sage: #4A6B53;
+      --sage-hover: #3B5743;
+      --sage-soft: #EBF2ED;
+      --blush-soft: #F6ECE7;
+      --blush-border: #E8CFC5;
+      --border: #EAE4DC;
+      --shadow-sm: 0 4px 14px rgba(44, 42, 41, 0.045);
+      --shadow-md: 0 10px 28px rgba(44, 42, 41, 0.075);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(235, 242, 237, 0.85) 0%, transparent 45%),
+        radial-gradient(circle at 85% 90%, rgba(246, 236, 231, 0.85) 0%, transparent 45%);
+      color: var(--text-dark);
+      min-height: 100vh;
+      line-height: 1.55;
+      padding: 28px 16px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* Disclosure top bar */
+    .disclosure-bar {
+      background: var(--card-white);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Profile Header */
+    .profile {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #4A6B53 0%, #7C9A84 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-md);
+      border: 3px solid #FFFFFF;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      line-height: 1.1;
+      color: var(--text-dark);
+    }
+
+    .handle {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--sage);
+      margin-top: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    .bio {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-top: 10px;
+      max-width: 360px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Section Header */
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--sage);
+      margin-bottom: 14px;
+    }
+
+    /* Product Cards */
+    .product-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .product-card {
+      background: var(--card-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: #D6CEC3;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .icon-box {
+      width: 50px;
+      height: 50px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--sage-soft);
+      color: var(--sage);
+    }
+
+    .icon-box.blush {
+      background: var(--blush-soft);
+      color: #8C5B4A;
+    }
+
+    .card-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--sage);
+      margin-bottom: 6px;
+    }
+
+    .badge.blush {
+      background: var(--blush-soft);
+      color: #8C5B4A;
+    }
+
+    .product-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin-bottom: 5px;
+    }
+
+    .product-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      text-decoration: none;
+      background: var(--sage);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 13px 16px;
+      border-radius: 12px;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--sage-hover);
+    }
+
+    .cta-btn:active {
+      transform: scale(0.99);
+    }
+
+    /* Quick 3-Step Routine Card */
+    .routine-card {
+      background: var(--card-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .routine-toggle {
+      width: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-dark);
+      padding: 2px 0;
+    }
+
+    .routine-toggle span.chevron {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      color: var(--sage);
+      transition: transform 0.2s ease;
+    }
+
+    .routine-toggle[aria-expanded="true"] span.chevron {
+      transform: rotate(180deg);
+    }
+
+    .routine-steps {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .routine-steps[hidden] {
+      display: none;
+    }
+
+    .step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--sage-soft);
+      color: var(--sage);
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .step-text {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .step-text strong {
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    /* Social Row */
+    .social-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-dark);
+      background: var(--card-white);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .social-pill:hover {
+      border-color: var(--sage);
+      color: var(--sage);
+    }
+
+    /* Footer Disclaimer */
+    footer {
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      padding: 0 8px;
+    }
+
+    footer p + p {
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- Top Affiliate Disclosure -->
+    <div class="disclosure-bar" role="note">
+      <strong>#ad #affiliate</strong> · Links below are Amazon affiliate links
+    </div>
+
+    <!-- Brand Header -->
+    <header class="profile">
+      <div class="avatar" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+          <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+        </svg>
+      </div>
+      <h1 class="brand-name">Glow &amp; Care</h1>
+      <p class="handle">@happylifechannel1 · Scalp Care Reset</p>
+      <p class="bio">Curated, budget-friendly Amazon hair &amp; scalp care essentials for a lighter, fresher wash-day routine.</p>
+    </header>
+
+    <!-- Main Product Picks -->
+    <div class="section-title">
+      <span>5-Day Scalp Care Reset Picks</span>
+    </div>
+
+    <section class="product-list" aria-label="Featured Amazon Scalp Care Finds">
+      <!-- Product 1: Rosemary Oil -->
+      <article class="product-card">
+        <div class="card-top">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+            </svg>
+          </div>
+          <div class="card-meta">
+            <span class="badge">Step 1 · Pre-Wash Oil</span>
+            <h2 class="product-title">Rosemary Mint Scalp &amp; Hair Oil</h2>
+            <p class="product-desc">Lightweight pre-diluted blend commonly used for pre-wash scalp rituals and nourishing dry ends.</p>
+          </div>
+        </div>
+        <a
+          class="cta-btn"
+          href="https://www.amazon.com/dp/B07N7PK9QK?tag=yungjason09-20"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          <span>Check Current Price on Amazon</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+      </article>
+
+      <!-- Product 2: Silicone Scalp Massager -->
+      <article class="product-card">
+        <div class="card-top">
+          <div class="icon-box blush" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8-4.9-3.6h6.1z"></path>
+            </svg>
+          </div>
+          <div class="card-meta">
+            <span class="badge blush">Step 2 · Wash-Day Tool</span>
+            <h2 class="product-title">Soft Silicone Scalp Massager</h2>
+            <p class="product-desc">Ergonomic shower brush designed to help distribute shampoo evenly, boost lather, and leave roots feeling fresh.</p>
+          </div>
+        </div>
+        <a
+          class="cta-btn"
+          href="https://www.amazon.com/dp/B076Q6442Z?tag=yungjason09-20"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          <span>Check Current Price on Amazon</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+      </article>
+    </section>
+
+    <!-- Collapsible 3-Step Routine Guide -->
+    <section class="routine-card" aria-label="Simple Wash-Day Guide">
+      <button class="routine-toggle" type="button" aria-expanded="true" onclick="toggleRoutine(this)">
+        <span>3-Step Wash-Day Reset Tip</span>
+        <span class="chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="routine-steps" id="routineSteps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <p class="step-text"><strong>Keep it light:</strong> Apply just a few drops of pre-diluted oil to hair sections for 30–45 minutes before showering.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <p class="step-text"><strong>Emulsify first:</strong> Work shampoo into oily roots before soaking under heavy water flow to help lift oil cleanly.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <p class="step-text"><strong>Gentle massage:</strong> Use a soft silicone scalp brush in small gentle motions for an even, refreshing lather, then rinse well.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Links -->
+    <nav class="social-row" aria-label="Follow Glow & Care">
+      <a class="social-pill" href="https://www.tiktok.com/@happylifechannel1" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a class="social-pill" href="https://www.pinterest.com/yungjason/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+    </nav>
+
+    <!-- Required Amazon Associates Footer -->
+    <footer>
+      <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
+      <p>Product prices and availability are accurate as of the date/time indicated on Amazon and are subject to change. Content is for general hair-care routine inspiration only and is not medical advice.</p>
+      <p style="margin-top: 10px; opacity: 0.75;">© 2026 Glow &amp; Care</p>
+    </footer>
+  </main>
+
+  <script>
+    function toggleRoutine(btn) {
+      const steps = document.getElementById('routineSteps');
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!isExpanded));
+      steps.hidden = isExpanded;
+    }
+  </script>
+</body>
+</html>
